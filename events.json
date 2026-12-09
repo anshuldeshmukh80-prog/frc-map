@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-08",
+ "checked": "2026-12-09",
  "source": "https://frc-events.firstinspires.org/2027/Events/EventList",
  "events": [
   {
@@ -499,7 +499,7 @@
   },
   {
    "code": "NYTR",
-   "name": "New York Tech Valley Regional",
+   "name": "New York Tech Valley Regional Presented by GE Aerospace",
    "city": "Albany",
    "st": "NY",
    "country": "USA",
