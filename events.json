@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-11",
+ "checked": "2026-12-12",
  "source": "https://frc-events.firstinspires.org/2027/Events/EventList",
  "events": [
   {
@@ -190,7 +190,7 @@
    "country": "USA",
    "week": 2,
    "dates": "Mar 10–13",
-   "cap": 47,
+   "cap": 48,
    "venue": "Alerus Center",
    "lat": 47.9108,
    "lng": -97.09136,
@@ -655,7 +655,7 @@
    "country": "USA",
    "week": 5,
    "dates": "Mar 31–Apr 3",
-   "cap": 41,
+   "cap": 42,
    "venue": "Park Hill South High School",
    "lat": 39.17646,
    "lng": -94.62467,
@@ -685,7 +685,7 @@
    "country": "USA",
    "week": 5,
    "dates": "Mar 31–Apr 3",
-   "cap": 47,
+   "cap": 48,
    "venue": "Rockland Community College - Athletic Center",
    "lat": 41.13309,
    "lng": -74.08864,
@@ -910,7 +910,7 @@
    "country": "USA",
    "week": 7,
    "dates": "Apr 14–17",
-   "cap": 41,
+   "cap": 46,
    "venue": "Buffalo State Sports Arena",
    "lat": 42.9346,
    "lng": -78.88605,
