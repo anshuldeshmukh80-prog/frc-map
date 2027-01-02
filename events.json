@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "source": "https://frc-events.firstinspires.org/2027/Events/EventList",
  "events": [
   {
@@ -750,7 +750,7 @@
    "lat": 34.72691,
    "lng": -86.59102,
    "precise": true,
-   "addr": "700 Monroe Street SW, Huntsville, AL USA"
+   "addr": "700 Monroe Street SW"
   },
   {
    "code": "CODE",
@@ -795,7 +795,7 @@
    "lat": 38.92874,
    "lng": -94.37492,
    "precise": true,
-   "addr": "901 NE Douglas St, Lee's Summit, MO USA"
+   "addr": "901 NE Douglas St"
   },
   {
    "code": "NYN2",
