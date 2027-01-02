@@ -750,7 +750,7 @@
    "lat": 34.72691,
    "lng": -86.59102,
    "precise": true,
-   "addr": "700 Monroe Street SW"
+   "addr": "700 Monroe Street SW, Huntsville, AL USA"
   },
   {
    "code": "CODE",
@@ -795,7 +795,7 @@
    "lat": 38.92874,
    "lng": -94.37492,
    "precise": true,
-   "addr": "901 NE Douglas St"
+   "addr": "901 NE Douglas St, Lee's Summit, MO USA"
   },
   {
    "code": "NYN2",
